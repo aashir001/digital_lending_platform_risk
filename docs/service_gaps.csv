@@ -1,0 +1,11 @@
+theme,kind,reviews,share_of_all_reviews,highest_lender,highest_lender_share
+app_problems,complaint,29,0.061,CASHe,0.118
+rejection_or_limit,complaint,24,0.05,KreditBee,0.112
+customer_support,complaint,22,0.046,Moneyview,0.089
+hidden_or_high_charges,complaint,13,0.027,Fibe,0.047
+high_interest,complaint,10,0.021,KreditBee,0.038
+penalty_and_late_fees,complaint,8,0.017,KreditBee,0.038
+low_loan_amount,complaint,5,0.01,CASHe,0.024
+collections_and_harassment,complaint,5,0.01,KreditBee,0.025
+positive_experience,praise,186,0.39,Fibe,0.518
+fast_and_easy,praise,82,0.172,Fibe,0.259

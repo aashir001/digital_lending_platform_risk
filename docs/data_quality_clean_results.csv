@@ -1,0 +1,24 @@
+status,check,got,expected
+PASS,application: duplicate SK_ID_CURR,0,0
+PASS,application: DAYS_EMPLOYED = 365243 left,0,0
+PASS,application: flagged rows that are not blank,0,0
+PASS,application: CODE_GENDER = XNA left,0,0
+PASS,application: train rows missing TARGET,0,0
+PASS,application: test rows that have a TARGET,0,0
+PASS,instalments: extra rows for the same instalment,0,0
+PASS,instalments: missing payment amount but not flagged unpaid,0,0
+PASS,instalments: scheduled amount <= 0 but not flagged,0,0
+PASS,instalments: borrower ID disagrees with previous_application,0,0
+PASS,previous_application: 365243 left in any of the 5 date columns,0,0
+PASS,previous_application: first-drawing flagged but not blank,0,0
+PASS,credit_card: negative balance but not flagged,0,0
+PASS,bureau: negative debt but not flagged,0,0
+PASS,bureau_balance: flag disagrees with join to bureau,0,0
+PASS,pos_cash: flag disagrees with join to previous_application,0,0
+PASS,credit_card: flag disagrees with join to previous_application,0,0
+PASS,instalments: flag disagrees with join to previous_application,0,0
+PASS,previous_application -> application: borrowers not found,0,0
+PASS,bureau -> application: borrowers not found,0,0
+PASS,pos_cash_balance -> application: borrowers not found,0,0
+PASS,credit_card_balance -> application: borrowers not found,0,0
+PASS,installments_payments -> application: borrowers not found,0,0

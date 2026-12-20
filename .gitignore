@@ -1,0 +1,17 @@
+# data and warehouse (too large, and the raw data is not ours to redistribute)
+data/raw/
+database/*.duckdb
+database/*.wal
+market/snapshots/
+# editor, OS and tool folders
+.DS_Store
+__pycache__/
+.vscode/
+.claude/
+.agents/
+_to_delete/
+excel/~$*
+~$*
+quick_*
+# sample workbooks are about 126 MB in total; regenerate with python/export_excel.py
+excel/*.xlsx

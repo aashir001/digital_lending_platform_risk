@@ -1,0 +1,313 @@
+feature,type,null_pct,n_unique,auc,decision,reason
+CNT_CHILDREN,numeric,0.0,15,0.5171232744092298,keep,
+AMT_INCOME_TOTAL,numeric,0.0,2548,0.4808613143578883,keep,
+AMT_CREDIT,numeric,0.0,5603,0.4814175830289895,drop,copy of AMT_GOODS_PRICE (corr 0.986)
+AMT_ANNUITY,numeric,0.0,13672,0.49992228996567173,keep,
+AMT_GOODS_PRICE,numeric,0.09,1002,0.4666623156038796,keep,
+REGION_POPULATION_RELATIVE,numeric,0.0,81,0.4676257123267641,keep,
+DAYS_BIRTH,numeric,0.0,17460,0.5830025432408042,drop,copy of app_age_years (corr -1.000)
+DAYS_EMPLOYED,numeric,18.01,12573,0.5823909971542091,keep,
+DAYS_REGISTRATION,numeric,0.0,15688,0.5425679157682305,keep,
+DAYS_ID_PUBLISH,numeric,0.0,6168,0.555670029380579,keep,
+OWN_CAR_AGE,numeric,65.99,62,0.5588841313356966,keep,
+FLAG_MOBIL,numeric,0.0,2,0.5000017687469489,keep,
+FLAG_EMP_PHONE,numeric,0.0,2,0.5324318045453185,drop,copy of days_employed_unknown (corr -0.999)
+FLAG_WORK_PHONE,numeric,0.0,2,0.5209167307494552,keep,
+FLAG_CONT_MOBILE,numeric,0.0,2,0.500029322725098,keep,
+FLAG_PHONE,numeric,0.0,2,0.48035852404468804,keep,
+FLAG_EMAIL,numeric,0.0,2,0.4992534900369744,keep,
+CNT_FAM_MEMBERS,numeric,0.0,17,0.5068335190014214,keep,
+REGION_RATING_CLIENT,numeric,0.0,3,0.548063198365152,keep,
+REGION_RATING_CLIENT_W_CITY,numeric,0.0,3,0.5491819141025376,keep,
+HOUR_APPR_PROCESS_START,numeric,0.0,24,0.47582286386542894,keep,
+REG_REGION_NOT_LIVE_REGION,numeric,0.0,2,0.501249860219117,keep,
+REG_REGION_NOT_WORK_REGION,numeric,0.0,2,0.5027970332274843,keep,
+LIVE_REGION_NOT_WORK_REGION,numeric,0.0,2,0.5010220358510364,keep,
+REG_CITY_NOT_LIVE_CITY,numeric,0.0,2,0.5218737999016327,keep,
+REG_CITY_NOT_WORK_CITY,numeric,0.0,2,0.5394154085781584,keep,
+LIVE_CITY_NOT_WORK_CITY,numeric,0.0,2,0.5229079026324077,keep,
+EXT_SOURCE_1,numeric,56.38,114584,0.33431904630188114,keep,
+EXT_SOURCE_2,numeric,0.21,119831,0.3438798599810875,keep,
+EXT_SOURCE_3,numeric,19.83,814,0.32060023358450496,keep,
+APARTMENTS_AVG,numeric,50.75,2339,0.4602968280721259,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+BASEMENTAREA_AVG,numeric,58.52,3780,0.47351984629391897,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+YEARS_BEGINEXPLUATATION_AVG,numeric,48.78,285,0.46901015439887855,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+YEARS_BUILD_AVG,numeric,66.5,149,0.47351280084819586,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+COMMONAREA_AVG,numeric,69.87,3181,0.4784956838238178,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+ELEVATORS_AVG,numeric,53.3,257,0.4607447737890208,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+ENTRANCES_AVG,numeric,50.35,285,0.472813310023296,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+FLOORSMAX_AVG,numeric,49.76,403,0.44961463291276177,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+FLOORSMIN_AVG,numeric,67.85,305,0.4643526811235731,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+LANDAREA_AVG,numeric,59.38,3527,0.48450722492900494,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+LIVINGAPARTMENTS_AVG,numeric,68.35,1868,0.4644663860706295,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+LIVINGAREA_AVG,numeric,50.19,5199,0.4528835072500803,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+NONLIVINGAPARTMENTS_AVG,numeric,69.43,386,0.49358020979501954,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+NONLIVINGAREA_AVG,numeric,55.18,3290,0.4846979084239057,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+APARTMENTS_MODE,numeric,50.75,760,0.4625412589919387,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+BASEMENTAREA_MODE,numeric,58.52,3841,0.4783372909568132,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+YEARS_BEGINEXPLUATATION_MODE,numeric,48.78,221,0.46929218201445444,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+YEARS_BUILD_MODE,numeric,66.5,154,0.47366150435805604,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+COMMONAREA_MODE,numeric,69.87,3128,0.4816554262449378,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+ELEVATORS_MODE,numeric,53.3,26,0.46348992212539436,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+ENTRANCES_MODE,numeric,50.35,30,0.47575873413198533,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+FLOORSMAX_MODE,numeric,49.76,25,0.4509015619425454,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+FLOORSMIN_MODE,numeric,67.85,25,0.4658970643165947,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+LANDAREA_MODE,numeric,59.38,3563,0.4868759469545586,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+LIVINGAPARTMENTS_MODE,numeric,68.35,736,0.46670879280546257,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+LIVINGAREA_MODE,numeric,50.19,5301,0.45579324349971695,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+NONLIVINGAPARTMENTS_MODE,numeric,69.43,167,0.49639722919438123,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+NONLIVINGAREA_MODE,numeric,55.18,3327,0.48658828862447057,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+APARTMENTS_MEDI,numeric,50.75,1148,0.4608166004731781,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+BASEMENTAREA_MEDI,numeric,58.52,3772,0.47415644231138937,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+YEARS_BEGINEXPLUATATION_MEDI,numeric,48.78,245,0.4688328141983997,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+YEARS_BUILD_MEDI,numeric,66.5,151,0.4733428109380498,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+COMMONAREA_MEDI,numeric,69.87,3202,0.47893388625554306,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+ELEVATORS_MEDI,numeric,53.3,46,0.4614110575313941,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+ENTRANCES_MEDI,numeric,50.35,46,0.473035195082709,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+FLOORSMAX_MEDI,numeric,49.76,49,0.4499731754212687,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+FLOORSMIN_MEDI,numeric,67.85,47,0.46466942876538436,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+LANDAREA_MEDI,numeric,59.38,3560,0.4848431294592099,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+LIVINGAPARTMENTS_MEDI,numeric,68.35,1097,0.46490111822725205,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+LIVINGAREA_MEDI,numeric,50.19,5281,0.45343881335956937,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+NONLIVINGAPARTMENTS_MEDI,numeric,69.43,214,0.49490895469971,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+NONLIVINGAREA_MEDI,numeric,55.18,3323,0.48567417507434957,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+TOTALAREA_MODE,numeric,48.27,5116,0.45463266211125747,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+EMERGENCYSTATE_MODE,numeric,47.4,2,0.5028470799756773,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+OBS_30_CNT_SOCIAL_CIRCLE,numeric,0.33,33,0.5091054179612878,keep,
+DEF_30_CNT_SOCIAL_CIRCLE,numeric,0.33,10,0.5188404026992084,keep,
+OBS_60_CNT_SOCIAL_CIRCLE,numeric,0.33,33,0.5089473606946392,drop,copy of OBS_30_CNT_SOCIAL_CIRCLE (corr 0.998)
+DEF_60_CNT_SOCIAL_CIRCLE,numeric,0.33,9,0.5157357339719888,keep,
+DAYS_LAST_PHONE_CHANGE,numeric,0.0,3773,0.5568636483115861,keep,
+FLAG_DOCUMENT_2,numeric,0.0,2,0.5000646452250932,keep,
+FLAG_DOCUMENT_3,numeric,0.0,2,0.5369325714262589,keep,
+FLAG_DOCUMENT_4,numeric,0.0,2,0.4999557813262772,keep,
+FLAG_DOCUMENT_5,numeric,0.0,2,0.49992928517636376,keep,
+FLAG_DOCUMENT_6,numeric,0.0,2,0.48512383904027995,keep,
+FLAG_DOCUMENT_7,numeric,0.0,2,0.499961373131586,keep,
+FLAG_DOCUMENT_8,numeric,0.0,2,0.49596514771238603,keep,
+FLAG_DOCUMENT_9,numeric,0.0,2,0.499502361460642,keep,
+FLAG_DOCUMENT_10,numeric,0.0,2,0.4999876187713576,keep,
+FLAG_DOCUMENT_11,numeric,0.0,2,0.4995154274597547,keep,
+FLAG_DOCUMENT_12,numeric,0.0,2,0.4999964625061022,keep,
+FLAG_DOCUMENT_13,numeric,0.0,2,0.498739970323098,keep,
+FLAG_DOCUMENT_14,numeric,0.0,2,0.499060113520851,keep,
+FLAG_DOCUMENT_15,numeric,0.0,2,0.4995830332074349,keep,
+FLAG_DOCUMENT_16,numeric,0.0,2,0.49788647564356364,keep,
+FLAG_DOCUMENT_17,numeric,0.0,2,0.4998987822179038,keep,
+FLAG_DOCUMENT_18,numeric,0.0,2,0.49868931483545353,keep,
+FLAG_DOCUMENT_19,numeric,0.0,2,0.4999392361146364,keep,
+FLAG_DOCUMENT_20,numeric,0.0,2,0.5000089020161144,keep,
+FLAG_DOCUMENT_21,numeric,0.0,2,0.5001245553382639,keep,
+AMT_REQ_CREDIT_BUREAU_HOUR,numeric,13.5,5,0.5001447759133625,keep,
+AMT_REQ_CREDIT_BUREAU_DAY,numeric,13.5,9,0.5006871806291208,keep,
+AMT_REQ_CREDIT_BUREAU_WEEK,numeric,13.5,9,0.5002429870349016,keep,
+AMT_REQ_CREDIT_BUREAU_MON,numeric,13.5,24,0.4951960543340603,keep,
+AMT_REQ_CREDIT_BUREAU_QRT,numeric,13.5,11,0.4937420823155024,keep,
+AMT_REQ_CREDIT_BUREAU_YEAR,numeric,13.5,25,0.5205958586928078,keep,
+days_employed_unknown,numeric,0.0,2,0.46756751068421126,keep,
+app_credit_income_ratio,numeric,0.0,48691,0.4980947720478475,keep,
+app_annuity_income_ratio,numeric,0.0,88804,0.5195313254321104,keep,
+app_implied_term,numeric,0.0,39083,0.4679437650825923,keep,
+app_goods_credit_ratio,numeric,0.09,2255,0.4308025381228902,keep,
+app_income_per_member,numeric,0.0,3064,0.48243056534340373,keep,
+app_age_years,numeric,0.0,17460,0.41699745675919575,keep,
+app_years_employed,numeric,18.01,12573,0.41760900284579094,drop,copy of DAYS_EMPLOYED (corr -1.000)
+app_employed_to_age,numeric,18.01,249154,0.43030445301919223,keep,
+app_ext_source_mean,numeric,0.06,296208,0.2834653866170827,keep,
+app_ext_source_min,numeric,0.06,138984,0.30898431849162955,keep,
+app_ext_source_n_missing,numeric,0.0,4,0.5259409222559374,keep,
+app_n_documents,numeric,0.0,5,0.510895246939838,keep,
+has_installments,numeric,0.0,2,0.5072741391547786,keep,
+inst_n_all,numeric,5.16,306,0.4699342325567375,keep,
+inst_n_late_all,numeric,5.16,97,0.5488066469432965,keep,
+inst_n_short_all,numeric,5.16,9,0.5042184207225624,keep,
+inst_n_unpaid_all,numeric,5.16,27,0.5024405161829748,keep,
+inst_pct_late_all,numeric,5.16,4678,0.5650815568292911,keep,
+inst_avg_days_late_all,numeric,5.16,22626,0.5595830695457524,keep,
+inst_max_days_late_all,numeric,5.16,1642,0.5500296144707224,keep,
+inst_paid_ratio_all,numeric,5.16,39568,0.4814561616965537,keep,
+inst_amt_late_all,numeric,5.16,138388,0.5474285460300871,keep,
+inst_n_12m,numeric,5.16,91,0.5074945781981673,keep,
+inst_n_late_12m,numeric,5.16,44,0.5546852971093547,keep,
+inst_n_short_12m,numeric,5.16,9,0.503922515690273,keep,
+inst_n_unpaid_12m,numeric,5.16,17,0.5024677761414689,keep,
+inst_pct_late_12m,numeric,29.27,580,0.5748948006721293,keep,
+inst_avg_days_late_12m,numeric,29.28,2631,0.5771588715204948,keep,
+inst_max_days_late_12m,numeric,29.28,192,0.578261351318193,keep,
+inst_paid_ratio_12m,numeric,29.27,23138,0.4794388698487041,keep,
+inst_amt_late_12m,numeric,5.16,57803,0.5520276701777885,keep,
+inst_n_6m,numeric,5.16,53,0.5091036256436625,keep,
+inst_n_late_6m,numeric,5.16,25,0.5389808840338978,keep,
+inst_n_short_6m,numeric,5.16,8,0.5037016209240553,keep,
+inst_n_unpaid_6m,numeric,5.16,16,0.5024032296414004,keep,
+inst_pct_late_6m,numeric,40.73,221,0.5643714866426142,keep,
+inst_avg_days_late_6m,numeric,40.75,1043,0.5658904449873001,keep,
+inst_max_days_late_6m,numeric,40.75,119,0.5673436608925239,keep,
+inst_paid_ratio_6m,numeric,40.73,12874,0.4811762486640942,keep,
+inst_amt_late_6m,numeric,5.16,36148,0.5377033785983657,keep,
+inst_n_3m,numeric,5.16,29,0.5111426209864072,keep,
+inst_n_late_3m,numeric,5.16,19,0.5303234625316933,keep,
+inst_n_short_3m,numeric,5.16,5,0.5035058765327617,keep,
+inst_n_unpaid_3m,numeric,5.16,12,0.5024340091961501,keep,
+inst_pct_late_3m,numeric,47.99,80,0.5556861002565067,keep,
+inst_avg_days_late_3m,numeric,48.01,447,0.5561938935725624,keep,
+inst_max_days_late_3m,numeric,48.01,76,0.5572281110416439,keep,
+inst_paid_ratio_3m,numeric,47.99,7203,0.48267005277772984,keep,
+inst_amt_late_3m,numeric,5.16,24266,0.5296342524915906,keep,
+has_previous_application,numeric,0.0,2,0.5076314231172654,keep,
+prev_n_all,numeric,5.35,65,0.5105030648212432,keep,
+prev_n_approved_all,numeric,5.35,26,0.4638307113462719,keep,
+prev_n_refused_all,numeric,5.35,46,0.5561025881983276,keep,
+prev_n_canceled_all,numeric,5.35,39,0.5145468178614783,keep,
+prev_pct_refused_all,numeric,5.35,397,0.5601988362661849,keep,
+prev_avg_credit_approved_all,numeric,5.67,185454,0.46734538662096825,keep,
+prev_max_credit_approved_all,numeric,5.67,58927,0.46376148282304414,keep,
+prev_n_12m,numeric,5.35,54,0.5319715385486041,keep,
+prev_n_approved_12m,numeric,5.35,9,0.5043211180734475,keep,
+prev_n_refused_12m,numeric,5.35,34,0.5417685483009013,keep,
+prev_n_canceled_12m,numeric,5.35,38,0.5139158582525115,keep,
+prev_pct_refused_12m,numeric,45.05,220,0.5622659656178169,keep,
+prev_avg_credit_approved_12m,numeric,60.23,54725,0.46556866704282157,keep,
+prev_max_credit_approved_12m,numeric,60.23,37036,0.4679150974914017,keep,
+prev_n_6m,numeric,5.35,38,0.5162986350074927,keep,
+prev_n_approved_6m,numeric,5.35,7,0.49879084967822895,keep,
+prev_n_refused_6m,numeric,5.35,23,0.5184799910247708,keep,
+prev_n_canceled_6m,numeric,5.35,30,0.5074639678381091,keep,
+prev_pct_refused_6m,numeric,70.7,139,0.5493330018130754,keep,
+prev_avg_credit_approved_6m,numeric,84.76,24276,0.4652761670052617,keep,
+prev_max_credit_approved_6m,numeric,84.76,20872,0.4652697679492984,keep,
+prev_n_3m,numeric,5.35,32,0.50770020244645,keep,
+prev_n_approved_3m,numeric,5.35,6,0.5011352676521325,keep,
+prev_n_refused_3m,numeric,5.35,22,0.5048585804537584,keep,
+prev_n_canceled_3m,numeric,5.35,20,0.5034120560264911,keep,
+prev_pct_refused_3m,numeric,85.32,88,0.5241622249047654,keep,
+prev_avg_credit_approved_3m,numeric,93.77,12242,0.45862909101077687,keep,
+prev_max_credit_approved_3m,numeric,93.77,11483,0.4593156439760454,drop,copy of prev_avg_credit_approved_3m (corr 0.990)
+prev_days_since_last_application,numeric,5.35,2922,0.4755544471735632,keep,
+prev_days_since_last_refusal,numeric,67.39,2921,0.439542215867124,keep,
+prev_n_cash_loans,numeric,5.35,59,0.5183117415742429,keep,
+prev_n_consumer_loans,numeric,5.35,36,0.4721804786491976,keep,
+prev_n_revolving_loans,numeric,5.35,27,0.5370265525076288,keep,
+has_bureau,numeric,0.0,2,0.4802085568892323,keep,
+bureau_n_all,numeric,14.31,60,0.4951090161614231,keep,
+bureau_n_active_all,numeric,14.31,23,0.5604104069447791,keep,
+bureau_n_overdue_all,numeric,14.31,8,0.5075266814231295,keep,
+bureau_sum_credit_all,numeric,14.32,205537,0.4808076379238783,keep,
+bureau_sum_debt_active_all,numeric,33.0,151719,0.5343284242942042,keep,
+bureau_debt_ratio_active_all,numeric,33.95,176750,0.5831228158273595,keep,
+bureau_n_12m,numeric,14.31,32,0.5799463533088142,keep,
+bureau_n_active_12m,numeric,14.31,15,0.5840285937695091,keep,
+bureau_n_overdue_12m,numeric,14.31,5,0.5048281198549851,keep,
+bureau_sum_credit_12m,numeric,50.65,72349,0.5223136818778712,keep,
+bureau_sum_debt_active_12m,numeric,58.68,96179,0.5351739190967186,keep,
+bureau_debt_ratio_active_12m,numeric,58.9,109574,0.5657891841539767,keep,
+bureau_n_6m,numeric,14.31,28,0.5614611969949981,keep,
+bureau_n_active_6m,numeric,14.31,12,0.5597166623824374,keep,
+bureau_n_overdue_6m,numeric,14.31,4,0.5022038367105399,keep,
+bureau_sum_credit_6m,numeric,72.75,36191,0.4987574783588798,keep,
+bureau_sum_debt_active_6m,numeric,76.46,53611,0.5157958094995106,keep,
+bureau_debt_ratio_active_6m,numeric,76.59,57997,0.5691282065759456,keep,
+bureau_n_3m,numeric,14.31,20,0.5412208336625384,keep,
+bureau_n_active_3m,numeric,14.31,10,0.5388150116354328,keep,
+bureau_n_overdue_3m,numeric,14.31,3,0.5005981264759843,keep,
+bureau_sum_credit_3m,numeric,87.49,17136,0.47580201637932523,keep,
+bureau_sum_debt_active_3m,numeric,89.13,23762,0.4934960429526509,keep,
+bureau_debt_ratio_active_3m,numeric,89.18,21591,0.5707820180284496,keep,
+bureau_n_bad_debt,numeric,14.31,2,0.500065288089301,keep,
+bureau_n_sold,numeric,14.31,8,0.5034842959339978,keep,
+bureau_max_overdue_amt,numeric,40.2,44798,0.546712594098026,keep,
+bureau_n_prolonged,numeric,14.31,4,0.5022177508834463,keep,
+bureau_days_since_last_loan,numeric,14.31,2923,0.41972090577099974,keep,
+bureau_n_credit_types,numeric,14.31,6,0.50595021262,keep,
+has_bureau_balance,numeric,0.0,2,0.5014088014230401,keep,
+bbal_n_months_all,numeric,70.01,1101,0.44245578551394926,keep,
+bbal_n_late_all,numeric,70.01,162,0.5433408186479279,keep,
+bbal_n_severe_all,numeric,70.01,132,0.5053478040264724,keep,
+bbal_pct_late_all,numeric,70.78,3724,0.549033545789271,keep,
+bbal_worst_status_all,numeric,70.78,6,0.541173317000289,keep,
+bbal_n_months_12m,numeric,70.01,352,0.48165313542433347,keep,
+bbal_n_late_12m,numeric,70.01,60,0.5421472730630159,keep,
+bbal_n_severe_12m,numeric,70.01,55,0.5032007338696165,keep,
+bbal_pct_late_12m,numeric,76.1,835,0.5440003969139937,keep,
+bbal_worst_status_12m,numeric,76.1,6,0.5429476047328595,keep,
+bbal_n_months_6m,numeric,70.01,221,0.4917527188128792,drop,copy of bbal_n_months_12m (corr 0.992)
+bbal_n_late_6m,numeric,70.01,37,0.5364692954493021,keep,
+bbal_n_severe_6m,numeric,70.01,37,0.5030853209715336,keep,
+bbal_pct_late_6m,numeric,78.17,389,0.5395609192043997,keep,
+bbal_worst_status_6m,numeric,78.17,6,0.5394860827296553,keep,
+bbal_n_months_3m,numeric,70.01,133,0.4969536343393041,drop,copy of bbal_n_months_12m (corr 0.981)
+bbal_n_late_3m,numeric,70.01,25,0.5299405044875817,keep,
+bbal_n_severe_3m,numeric,70.01,25,0.5022976890811544,drop,copy of bbal_n_severe_6m (corr 0.980)
+bbal_pct_late_3m,numeric,79.83,182,0.5340358132997515,keep,
+bbal_worst_status_3m,numeric,79.83,6,0.5340591227649718,keep,
+bbal_n_loans,numeric,70.01,56,0.49707729550638613,keep,
+bbal_n_loans_ever_late,numeric,70.01,23,0.5426820015210575,keep,
+bbal_months_since_last_late,numeric,89.9,94,0.43105940939468135,keep,
+has_pos_cash,numeric,0.0,2,0.5055766315618312,keep,
+pos_n_months_all,numeric,5.88,227,0.4544165941551922,keep,
+pos_n_dpd_all,numeric,5.88,103,0.523708783562391,keep,
+pos_n_dpd_def_all,numeric,5.88,62,0.5245952162736925,keep,
+pos_pct_dpd_all,numeric,5.88,2499,0.5260099284585975,keep,
+pos_max_dpd_all,numeric,5.88,1919,0.5241379490057023,keep,
+pos_n_months_12m,numeric,5.88,51,0.48500359216861616,keep,
+pos_n_dpd_12m,numeric,5.88,21,0.5145882926975168,keep,
+pos_n_dpd_def_12m,numeric,5.88,21,0.5119948226676726,keep,
+pos_pct_dpd_12m,numeric,32.72,226,0.5208801582578022,keep,
+pos_max_dpd_12m,numeric,32.72,886,0.5208788291260105,keep,
+pos_n_months_6m,numeric,5.88,27,0.48256745335397905,keep,
+pos_n_dpd_6m,numeric,5.88,18,0.5077958411966458,keep,
+pos_n_dpd_def_6m,numeric,5.88,18,0.5060830739894465,keep,
+pos_pct_dpd_6m,numeric,45.99,77,0.5149176648409309,keep,
+pos_max_dpd_6m,numeric,45.99,819,0.5149216412216857,keep,
+pos_n_months_3m,numeric,5.88,15,0.48332731816328106,keep,
+pos_n_dpd_3m,numeric,5.88,10,0.5054526067501831,keep,
+pos_n_dpd_def_3m,numeric,5.88,10,0.5042126838010715,keep,
+pos_pct_dpd_3m,numeric,54.59,28,0.5128581312236287,keep,
+pos_max_dpd_3m,numeric,54.59,715,0.5128673523936309,keep,
+pos_n_loans,numeric,5.88,25,0.4509084360618601,keep,
+pos_n_loans_ever_dpd,numeric,5.88,9,0.5239781550595697,keep,
+pos_n_loans_completed,numeric,5.88,23,0.45968358734325937,keep,
+pos_months_since_last_dpd,numeric,82.22,96,0.40695624126016644,keep,
+has_credit_card,numeric,0.0,2,0.5113549812855173,keep,
+cc_n_months_all,numeric,71.74,128,0.4409775230794329,keep,
+cc_n_dpd_all,numeric,71.74,91,0.49247602826466524,keep,
+cc_n_min_missed_all,numeric,71.74,39,0.5293433690282064,keep,
+cc_n_over_limit_all,numeric,71.74,86,0.5853755583658784,keep,
+cc_avg_util_all,numeric,72.02,59024,0.6287527503953404,keep,
+cc_max_util_all,numeric,72.02,55724,0.6071430598308715,keep,
+cc_n_months_12m,numeric,71.74,26,0.47420894466576746,keep,
+cc_n_dpd_12m,numeric,71.74,13,0.5127980580336522,keep,
+cc_n_min_missed_12m,numeric,71.74,12,0.5541077882603497,keep,
+cc_n_over_limit_12m,numeric,71.74,14,0.613389834415406,keep,
+cc_avg_util_12m,numeric,76.81,37591,0.6386498835316033,keep,
+cc_max_util_12m,numeric,76.81,36863,0.6506314574584013,keep,
+cc_n_months_6m,numeric,71.74,13,0.5207869875970699,keep,
+cc_n_dpd_6m,numeric,71.74,7,0.5110447351017845,keep,
+cc_n_min_missed_6m,numeric,71.74,7,0.5465858701015764,keep,
+cc_n_over_limit_6m,numeric,71.74,8,0.6046830711446182,keep,
+cc_avg_util_6m,numeric,77.9,33996,0.6438644487577073,keep,
+cc_max_util_6m,numeric,77.9,33711,0.6544977416440595,keep,
+cc_n_months_3m,numeric,71.74,10,0.5199896488704157,keep,
+cc_n_dpd_3m,numeric,71.74,4,0.5070121127604709,keep,
+cc_n_min_missed_3m,numeric,71.74,4,0.5301824791409717,keep,
+cc_n_over_limit_3m,numeric,71.74,5,0.5884506889292828,keep,
+cc_avg_util_3m,numeric,78.73,31769,0.6495835032563427,drop,copy of cc_max_util_3m (corr 0.986)
+cc_max_util_3m,numeric,78.73,31633,0.6545788086065863,keep,
+cc_n_cards,numeric,71.74,4,0.5006547263631473,keep,
+cc_max_dpd,numeric,71.74,409,0.49639771231972385,keep,
+cc_months_since_last_dpd,numeric,94.18,96,0.4021497253544362,keep,
+cc_atm_share,numeric,80.61,31415,0.4860524711657192,keep,
+NAME_CONTRACT_TYPE,categorical,0.0,2,,keep,"categorical, encoded in the model step"
+FLAG_OWN_CAR,categorical,0.0,2,,keep,"categorical, encoded in the model step"
+FLAG_OWN_REALTY,categorical,0.0,2,,keep,"categorical, encoded in the model step"
+NAME_TYPE_SUITE,categorical,0.42,7,,keep,"categorical, encoded in the model step"
+NAME_INCOME_TYPE,categorical,0.0,8,,keep,"categorical, encoded in the model step"
+NAME_EDUCATION_TYPE,categorical,0.0,5,,keep,"categorical, encoded in the model step"
+NAME_FAMILY_STATUS,categorical,0.0,6,,keep,"categorical, encoded in the model step"
+NAME_HOUSING_TYPE,categorical,0.0,6,,keep,"categorical, encoded in the model step"
+OCCUPATION_TYPE,categorical,31.35,18,,keep,"categorical, encoded in the model step"
+WEEKDAY_APPR_PROCESS_START,categorical,0.0,7,,keep,"categorical, encoded in the model step"
+ORGANIZATION_TYPE,categorical,0.0,58,,keep,"categorical, encoded in the model step"
+FONDKAPREMONT_MODE,categorical,68.39,4,,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+HOUSETYPE_MODE,categorical,50.18,3,,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"
+WALLSMATERIAL_MODE,categorical,50.84,7,,drop,"building / housing column: weak, mostly blank, and a location and wealth proxy"

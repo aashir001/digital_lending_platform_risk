@@ -1,0 +1,37 @@
+lender,hand_labelled_metric,hand_values,source_url,result
+KreditBee,interest_rate_pa,20 | 20,https://apps.apple.com/in/app/id1488736283,miss
+KreditBee,processing_fee_pct,2.5 | 2.5,https://apps.apple.com/in/app/id1488736283,miss
+KreditBee,interest_rate_pa,12 | 28.5,https://paisabazaar.com/personal-loan/kreditbee,hit
+KreditBee,processing_fee_pct,5.1,https://paisabazaar.com/personal-loan/kreditbee,hit
+KreditBee,loan_amount_inr,6000 | 1000000,https://paisabazaar.com/personal-loan/kreditbee,miss
+KreditBee,tenure_months,6 | 60,https://paisabazaar.com/personal-loan/kreditbee,miss
+Moneyview,interest_rate_pa,14,https://moneyview.in/loans/personal-loan-interest-rates,hit
+Moneyview,processing_fee_pct,2,https://moneyview.in/loans/personal-loan-interest-rates,hit
+Moneyview,interest_rate_pa,20 | 20,https://apps.apple.com/in/app/id6468976019,hit
+Moneyview,processing_fee_pct,2.5 | 2.5,https://apps.apple.com/in/app/id6468976019,hit
+Moneyview,loan_amount_inr,5000 | 6000000,https://moneyview.in/personal-loan-interest-rates-and-charges,hit
+Moneyview,tenure_months,3 | 72,https://moneyview.in/personal-loan-interest-rates-and-charges,hit
+Navi,interest_rate_pa,9.9 | 45,https://navi.com/blog/?p=6666,miss
+Navi,processing_fee_inr,7500,https://navi.com/personal-loan/10-lakh,page_not_readable
+Navi,loan_amount_inr,2000000,https://navi.com/personal-loan/10-lakh,page_not_readable
+Navi,tenure_months,3 | 72,https://navi.com/personal-loan/10-lakh,page_not_readable
+Fibe,interest_rate_pa,18,https://www.fibe.in/personal-loan/2-lakh-personal-loan,hit
+Fibe,processing_fee_pct,2,https://www.fibe.in/personal-loan/2-lakh-personal-loan,hit
+Fibe,loan_amount_inr,1000000,https://www.fibe.in/personal-loan/2-lakh-personal-loan,hit
+Fibe,tenure_months,6 | 36,https://www.fibe.in/personal-loan/2-lakh-personal-loan,hit
+CASHe,interest_rate_pa,33.5 | 36,https://apps.apple.com/in/app/cashe-online-instant-loan-app/id1261854922,miss
+CASHe,apr_max,48,https://apps.apple.com/in/app/cashe-online-instant-loan-app/id1261854922,hit
+CASHe,processing_fee_pct,5.5 | 5.5,https://apps.apple.com/in/app/cashe-online-instant-loan-app/id1261854922,miss
+CASHe,tenure_months,9 | 18,https://apps.apple.com/in/app/cashe-online-instant-loan-app/id1261854922,hit
+CASHe,processing_fee_pct,5.5,https://www.bajajfinservmarkets.in/personal-loan/cashe-pre-approved-personal-loan,miss
+Kissht,interest_rate_pa,15 | 15,https://www.kissht.com/instantloans,hit
+Kissht,interest_rate_pa,33 | 33,https://play.google.com/store/apps/details?id=com.fastbanking,hit
+Kissht,processing_fee_pct,3 | 7.08,https://play.google.com/store/apps/details?id=com.fastbanking,miss
+Kissht,interest_rate_pa,6 | 36,https://www.kissht.com/personal-loan,hit
+Kissht,loan_amount_inr,5000 | 6000000,https://www.kissht.com/personal-loan,hit
+Kissht,tenure_months,3 | 72,https://www.kissht.com/personal-loan,hit
+RBI / market,NBFC sector gross NPA ratio,4.0,https://business-standard.com/finance/news/rbi-red-flags-nbfc-consumer-credit-calls-for-close-monitoring-of-a-few-124062701063_1.html,hit
+RBI / market,Vintage delinquency in NBFC personal loans,8.2,https://business-standard.com/finance/news/rbi-red-flags-nbfc-consumer-credit-calls-for-close-monitoring-of-a-few-124062701063_1.html,hit
+RBI / market,"Banks' gross NPA, unsecured retail loans",1.7,https://business-standard.com/industry/banking/private-banks-masking-worsening-retail-asset-quality-with-write-offs-rbi-124123000916_1.html,hit
+RBI / market,Unsecured loans share of fintech loan book,70.0,https://www.business-standard.com/finance/news/fintechs-unsecured-loans-rbi-financial-stability-report-125123100962_1.html,no_rule_for_metric
+RBI / market,"Rise in delinquencies, personal loans under Rs 10,000 taken Dec 2023 to Jun 2024",44.0,https://www.crifhighmark.com/news-events/news/2025/jan/personal-loans-under-rs-10-000-record-higher-default-rate,no_rule_for_metric

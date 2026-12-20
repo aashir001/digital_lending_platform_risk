@@ -1,0 +1,55 @@
+status,check,got,expected
+PASS,"application_train rows, database vs CSV",307511,307511
+PASS,"application_test rows, database vs CSV",48744,48744
+PASS,"previous_application rows, database vs CSV",1670214,1670214
+PASS,"bureau rows, database vs CSV",1716428,1716428
+PASS,"bureau_balance rows, database vs CSV",27299925,27299925
+PASS,"pos_cash_balance rows, database vs CSV",10001358,10001358
+PASS,"credit_card_balance rows, database vs CSV",3840312,3840312
+PASS,"installments_payments rows, database vs CSV",13605401,13605401
+PASS,train: duplicate SK_ID_CURR,0,0
+PASS,test: duplicate SK_ID_CURR,0,0
+PASS,train and test share a borrower,0,0
+PASS,previous_application: duplicate SK_ID_PREV,0,0
+PASS,bureau: duplicate SK_ID_BUREAU,0,0
+PASS,"bureau_balance: duplicate (account, month)",0,0
+PASS,"pos_cash: duplicate (loan, month)",0,0
+PASS,"credit_card: duplicate (loan, month)",0,0
+FAIL,installments: extra rows for the same instalment,653483,0
+PASS,previous_application -> application,0,0
+PASS,bureau -> application,0,0
+PASS,pos_cash -> application,0,0
+PASS,credit_card -> application,0,0
+PASS,installments -> application,0,0
+FAIL,bureau_balance -> bureau,3120184,0
+FAIL,pos_cash -> previous_application,340561,0
+FAIL,credit_card -> previous_application,1082816,0
+FAIL,installments -> previous_application,1250826,0
+PASS,installments: borrower ID disagrees with previous_application,0,0
+PASS,train: missing SK_ID_CURR,0,0
+PASS,train: missing TARGET,0,0
+PASS,train: TARGET not 0 or 1,0,0
+FAIL,installments: missing payment amount,2905,0
+FAIL,installments: missing payment date,2905,0
+INFO,train: columns more than 50% empty (of 122),41,
+FAIL,train: DAYS_EMPLOYED = 365243 (placeholder),55374,0
+FAIL,test: DAYS_EMPLOYED = 365243 (placeholder),9274,0
+FAIL,train: CODE_GENDER = XNA,4,0
+PASS,train: income zero or negative,0,0
+PASS,train: loan amount zero or negative,0,0
+PASS,train: DAYS_BIRTH not negative,0,0
+FAIL,previous_application: DAYS_FIRST_DRAWING = 365243,934444,0
+FAIL,installments: scheduled amount zero or negative,290,0
+PASS,installments: negative payment,0,0
+FAIL,credit_card: negative balance,2345,0
+FAIL,bureau: negative debt,8418,0
+PASS,"train: CODE_GENDER not F, M or XNA",0,0
+PASS,train: contract type unexpected,0,0
+PASS,bureau: CREDIT_ACTIVE unexpected,0,0
+PASS,bureau_balance: STATUS unexpected,0,0
+PASS,previous_application: status unexpected,0,0
+PASS,bureau_balance: month after application,0,0
+PASS,pos_cash: month after application,0,0
+PASS,credit_card: month after application,0,0
+PASS,installments: paid after application,0,0
+INFO,installments: paid later than due date,1146669,

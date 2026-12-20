@@ -1,0 +1,19 @@
+scenario,parameter,value,rule,fact_ids
+Optimistic,gross_revenue_pct,18.0,middle value across lenders of high ends,7b555fb5-16;e3f358d6-8;3fd54ba8-12;8921688a-6
+Optimistic,funding_cost_rate_pct,10.4,lowest extracted average cost of borrowing,4654e667-1;23303095-4;23303095-5;23303095-6
+Optimistic,funding_cost_pct_of_loan,5.72,that rate applied to a 12-month reducing-balance loan,4654e667-1;23303095-4;23303095-5;23303095-6
+Optimistic,revenue_pct,12.28,"gross revenue minus funding cost (running costs not sourced, excluded)",7b555fb5-16;e3f358d6-8;3fd54ba8-12;8921688a-6;4654e667-1;23303095-4;23303095-5;23303095-6
+Optimistic,credit_cost_pct,2.32,middle value of Navi FY26 credit costs,67806aa7-2;67806aa7-12;67806aa7-13;e84a450c-7;4654e667-2;4654e667-5
+Optimistic,loss_pct,28.7,"credit cost / struggle rate, capped at 100% (modelling choice)",67806aa7-2;67806aa7-12;67806aa7-13;e84a450c-7;4654e667-2;4654e667-5
+Base,gross_revenue_pct,14.07,middle value across lenders of mid points,7b555fb5-16;e3f358d6-8;3fd54ba8-12;8921688a-6
+Base,funding_cost_rate_pct,11.17,middle extracted average cost of borrowing,4654e667-1;23303095-4;23303095-5;23303095-6
+Base,funding_cost_pct_of_loan,6.15,that rate applied to a 12-month reducing-balance loan,4654e667-1;23303095-4;23303095-5;23303095-6
+Base,revenue_pct,7.92,"gross revenue minus funding cost (running costs not sourced, excluded)",7b555fb5-16;e3f358d6-8;3fd54ba8-12;8921688a-6;4654e667-1;23303095-4;23303095-5;23303095-6
+Base,credit_cost_pct,4.25,middle value of Navi FY25 credit costs,67806aa7-1;67806aa7-10;e84a450c-5;4654e667-3;4654e667-6
+Base,loss_pct,52.6,"credit cost / struggle rate, capped at 100% (modelling choice)",67806aa7-1;67806aa7-10;e84a450c-5;4654e667-3;4654e667-6
+Stress,gross_revenue_pct,9.8,middle value across lenders of low ends,7b555fb5-16;e3f358d6-8;3fd54ba8-12;8921688a-6
+Stress,funding_cost_rate_pct,12.39,highest extracted average cost of borrowing,4654e667-1;23303095-4;23303095-5;23303095-6
+Stress,funding_cost_pct_of_loan,6.84,that rate applied to a 12-month reducing-balance loan,4654e667-1;23303095-4;23303095-5;23303095-6
+Stress,revenue_pct,2.96,"gross revenue minus funding cost (running costs not sourced, excluded)",7b555fb5-16;e3f358d6-8;3fd54ba8-12;8921688a-6;4654e667-1;23303095-4;23303095-5;23303095-6
+Stress,credit_cost_pct,9.99,middle value of Fibe FY25 credit costs,23303095-8
+Stress,loss_pct,100.0,"credit cost / struggle rate, capped at 100% (modelling choice)",23303095-8

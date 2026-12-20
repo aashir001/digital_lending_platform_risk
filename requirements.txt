@@ -1,0 +1,15 @@
+duckdb
+pandas
+numpy
+scipy
+scikit-learn
+lightgbm
+shap
+joblib
+streamlit
+altair
+xlsxwriter
+openpyxl
+pypdf
+certifi
+google-play-scraper

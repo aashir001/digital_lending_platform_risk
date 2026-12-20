@@ -1,0 +1,4 @@
+scenario,revenue_pct,loss_pct,note
+Optimistic,0.1228,0.2874,"Highest lender revenue, lowest funding cost, Navi FY26 credit cost"
+Base,0.0792,0.5265,"Middle lender revenue and funding cost, Navi FY25 credit cost"
+Stress,0.0296,1.0,"Lowest lender revenue, highest funding cost, Fibe FY25 credit cost (capped at 100%)"

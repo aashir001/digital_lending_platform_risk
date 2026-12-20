@@ -1,0 +1,31 @@
+example,SK_ID_CURR,score,effect,rank,feature,value,shap
+riskiest in sample,132493,0.7757615503104766,raises risk,1,app_ext_source_mean,0.198,0.7646245946512018
+riskiest in sample,132493,0.7757615503104766,raises risk,2,app_ext_source_min,0.124,0.3370686244861754
+riskiest in sample,132493,0.7757615503104766,raises risk,3,bureau_n_active_all,10,0.33120128500098966
+riskiest in sample,132493,0.7757615503104766,raises risk,4,cc_max_util_3m,1.18,0.2679597728575372
+riskiest in sample,132493,0.7757615503104766,raises risk,5,app_goods_credit_ratio,0.703,0.2479802034664394
+riskiest in sample,132493,0.7757615503104766,lowers risk,1,DAYS_EMPLOYED,-5.34e+03,-0.14840554207973952
+riskiest in sample,132493,0.7757615503104766,lowers risk,2,bureau_n_all,12,-0.1271625402464597
+riskiest in sample,132493,0.7757615503104766,lowers risk,3,bureau_max_overdue_amt,0,-0.03838493905702135
+riskiest in sample,132493,0.7757615503104766,lowers risk,4,FLAG_WORK_PHONE,0,-0.037282724550051244
+riskiest in sample,132493,0.7757615503104766,lowers risk,5,OCCUPATION_TYPE,Core staff,-0.037231167393716944
+median in sample,353879,0.04691868855684308,raises risk,1,app_goods_credit_ratio,0.716,0.26427816753956546
+median in sample,353879,0.04691868855684308,raises risk,2,inst_pct_late_all,0.4,0.18309860160242264
+median in sample,353879,0.04691868855684308,raises risk,3,app_annuity_income_ratio,0.297,0.08451075322632358
+median in sample,353879,0.04691868855684308,raises risk,4,pos_n_months_all,11,0.07223123393886573
+median in sample,353879,0.04691868855684308,raises risk,5,bureau_sum_credit_all,blank,0.07123296669466966
+median in sample,353879,0.04691868855684308,lowers risk,1,app_ext_source_mean,0.705,-0.5045813159140324
+median in sample,353879,0.04691868855684308,lowers risk,2,EXT_SOURCE_1,0.79,-0.17914806683458695
+median in sample,353879,0.04691868855684308,lowers risk,3,DAYS_ID_PUBLISH,-5.5e+03,-0.1030295468185014
+median in sample,353879,0.04691868855684308,lowers risk,4,app_ext_source_min,0.621,-0.09397794478502426
+median in sample,353879,0.04691868855684308,lowers risk,5,AMT_ANNUITY,2.14e+04,-0.08528721494654064
+safest in sample,126419,0.0027171404357381724,raises risk,1,AMT_ANNUITY,3.57e+04,0.08358905518980474
+safest in sample,126419,0.0027171404357381724,raises risk,2,OBS_30_CNT_SOCIAL_CIRCLE,9,0.07616738649458511
+safest in sample,126419,0.0027171404357381724,raises risk,3,bbal_n_months_all,28,0.04396921816603832
+safest in sample,126419,0.0027171404357381724,raises risk,4,NAME_EDUCATION_TYPE,Secondary / secondary special,0.026076231227674114
+safest in sample,126419,0.0027171404357381724,raises risk,5,REGION_POPULATION_RELATIVE,0.0189,0.024758146896784936
+safest in sample,126419,0.0027171404357381724,lowers risk,1,app_ext_source_mean,0.718,-0.4754314071798938
+safest in sample,126419,0.0027171404357381724,lowers risk,2,app_n_documents,2,-0.3943785456809645
+safest in sample,126419,0.0027171404357381724,lowers risk,3,app_implied_term,37.9,-0.35843464772945877
+safest in sample,126419,0.0027171404357381724,lowers risk,4,EXT_SOURCE_1,0.829,-0.1990466739565715
+safest in sample,126419,0.0027171404357381724,lowers risk,5,app_goods_credit_ratio,1,-0.14098441913012816
